@@ -1,0 +1,735 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Edom Kitchen · ኤዶም ማዕድ — Ethiopian Restaurant, Bole Bulbula, Addis Ababa</title>
+<meta name="description" content="Edom Kitchen is a 24-hour Ethiopian restaurant in Bole Bulbula, Addis Ababa. Fasting and non-fasting dishes — kitfo, doro wot, tibs, shiro, firfir and beyaynetu. Dine in, takeaway or order by phone. Call 0911 338 928.">
+<meta name="keywords" content="Ethiopian restaurant Addis Ababa, Ethiopian food Bole, fasting food Addis Ababa, kitfo Addis Ababa, restaurant open 24 hours Addis Ababa, Edom Kitchen Addis Ababa">
+<meta property="og:title" content="Edom Kitchen · ኤዶም ማዕድ — Ethiopian Restaurant in Addis Ababa">
+<meta property="og:description" content="Fasting and non-fasting Ethiopian dishes, served 24 hours in Bole Bulbula. Dine in, takeaway or call to order.">
+<meta property="og:type" content="website">
+<meta property="og:image" content="share.png">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="emblem-green.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Lora:ital,wght@0,400;0,500;0,600;1,400&family=Poppins:wght@300;400;500;600;700&family=Noto+Sans+Ethiopic:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{
+  --green:#1F3A2E; --green-deep:#152A20; --green-mid:#2C4C3C;
+  --ivory:#F6EFE0; --ivory-2:#FBF7EE; --paper:#FFFDF8;
+  --terra:#B5573A; --gold:#C9A063; --gold-soft:#E3C79B;
+  --char:#232323; --muted:#6F6A60; --line:rgba(31,58,46,.14);
+  --sans:'Poppins','Noto Sans Ethiopic',system-ui,sans-serif;
+  --serif:'Lora','Noto Sans Ethiopic',Georgia,serif;
+  --wrap:1180px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;overflow-x:hidden;background:var(--paper);color:var(--char);font-family:var(--sans);font-size:16px;line-height:1.65;-webkit-font-smoothing:antialiased}
+img{display:block;max-width:100%}
+a{color:inherit;text-decoration:none}
+button{font-family:inherit}
+.wrap{width:100%;max-width:var(--wrap);margin:0 auto;padding:0 28px}
+h1,h2,h3,h4{margin:0;font-family:var(--serif);font-weight:500;letter-spacing:-.01em;overflow-wrap:break-word}
+.eyebrow{font-family:var(--sans);font-size:.70rem;font-weight:600;letter-spacing:.22em;text-transform:uppercase}
+.pattern{background-image:url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='64' height='64'><g fill='%23F6EFE0'><path d='M32 20l6 6-6 6-6-6z'/><path d='M8 44l5 5-5 5-5-5z'/><path d='M56 44l5 5-5 5-5-5z'/></g></svg>");background-size:64px 64px}
+
+/* ornament */
+.orn{display:flex;align-items:center;justify-content:center;gap:9px;margin:0 auto}
+.orn i{width:6px;height:6px;background:currentColor;transform:rotate(45deg);display:block;opacity:.85}
+.orn b{height:1px;background:currentColor;display:block;width:54px;opacity:.5}
+.orn.sm i{width:4px;height:4px}.orn.sm b{width:34px}
+
+/* top bar */
+.topbar{background:var(--green-deep);color:var(--ivory);font-size:.76rem;letter-spacing:.04em}
+.topbar .wrap{display:flex;align-items:center;justify-content:space-between;gap:14px;min-height:40px;flex-wrap:wrap}
+.topbar .dot{display:inline-block;width:6px;height:6px;border-radius:50%;background:var(--gold);margin-right:9px;vertical-align:middle}
+.topbar-r{display:flex;align-items:center;gap:16px}
+.langs{display:flex;border:1px solid rgba(246,239,224,.28);border-radius:999px;overflow:hidden}
+.langs button{all:unset;cursor:pointer;padding:3px 13px;font-size:.72rem;font-weight:600;letter-spacing:.08em;color:rgba(246,239,224,.72);font-family:var(--sans)}
+.langs button.on{background:var(--gold);color:var(--green-deep)}
+
+/* nav */
+.nav{position:sticky;top:0;z-index:60;background:rgba(255,253,248,.94);backdrop-filter:blur(12px);border-bottom:1px solid var(--line)}
+.nav .wrap{position:relative;display:flex;align-items:center;justify-content:space-between;gap:20px;min-height:82px}
+.nav img{height:38px;width:auto}
+.menu{display:flex;align-items:center;gap:28px;font-size:.84rem;font-weight:500;letter-spacing:.03em}
+.menu a{padding:6px 0;border-bottom:1.5px solid transparent;transition:border-color .2s;cursor:pointer}
+.menu a:hover,.menu a.on{border-color:var(--terra)}
+.nav-r{display:flex;align-items:center;gap:10px}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:9px;padding:13px 25px;border-radius:999px;font-size:.82rem;font-weight:600;letter-spacing:.05em;transition:transform .18s,background .2s;white-space:nowrap;cursor:pointer;border:0}
+.btn:hover{transform:translateY(-2px)}
+.btn-terra{background:var(--terra);color:#fff}
+.btn-gold{background:var(--gold);color:var(--green-deep)}
+.btn-ghost{border:1.5px solid rgba(246,239,224,.45);color:var(--ivory);background:transparent}
+.btn-ghost:hover{background:rgba(246,239,224,.1)}
+.btn-dark{border:1.5px solid var(--green);color:var(--green);background:transparent}
+.btn-sm{padding:9px 18px;font-size:.76rem}
+.nav-toggle{display:none;background:none;border:0;cursor:pointer;font-size:1.5rem;color:var(--green);padding:4px 8px}
+
+/* views */
+.view{display:none}
+.view.on{display:block}
+section{padding:92px 0}
+
+/* hero */
+.hero{position:relative;background:var(--green);color:var(--ivory);overflow:hidden;text-align:center}
+.hero .pattern{position:absolute;inset:0;opacity:.06}
+.hero-emblem{position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);width:min(560px,92%);opacity:.05;pointer-events:none}
+.hero .wrap{position:relative;padding-top:96px;padding-bottom:104px}
+.hero .orn{color:var(--gold);margin-bottom:30px}
+.hero .eyebrow{color:var(--gold);margin-bottom:22px}
+.hero h1{font-size:clamp(2.3rem,6vw,4.3rem);line-height:1.06;color:var(--ivory);max-width:15ch;margin:0 auto}
+.hero .am-h1{display:block;font-family:var(--serif);font-size:clamp(1.15rem,2.6vw,1.9rem);margin-top:20px;color:var(--gold-soft);font-weight:400;line-height:1.5}
+.hero p.lead{font-family:var(--serif);font-size:1.07rem;line-height:1.9;color:rgba(246,239,224,.84);max-width:60ch;margin:30px auto 0}
+.hero p.lead .sub{display:block;font-size:.9em;margin-top:12px;color:rgba(246,239,224,.6)}
+.cta{display:flex;flex-wrap:wrap;gap:13px;justify-content:center;margin-top:40px}
+.badge24{display:inline-flex;align-items:center;gap:11px;margin-top:42px;padding:11px 24px 11px 17px;border:1px solid rgba(201,160,99,.4);border-radius:999px;font-size:.73rem;font-weight:600;letter-spacing:.2em;text-transform:uppercase;color:var(--gold-soft)}
+.pulse{width:8px;height:8px;border-radius:50%;background:var(--gold);box-shadow:0 0 0 0 rgba(201,160,99,.6);animation:pulse 2.4s infinite}
+@keyframes pulse{70%{box-shadow:0 0 0 11px rgba(201,160,99,0)}100%{box-shadow:0 0 0 0 rgba(201,160,99,0)}}
+
+/* stat band */
+.band{background:var(--green-deep);color:var(--ivory);padding:0}
+.band .wrap{display:grid;grid-template-columns:repeat(3,1fr);gap:0}
+.stat{padding:38px 18px;text-align:center;border-right:1px solid rgba(246,239,224,.12)}
+.stat:last-child{border-right:0}
+.stat b{display:block;font-family:var(--serif);font-size:2.1rem;color:var(--gold);font-weight:500;line-height:1}
+.stat span{display:block;margin-top:9px;font-size:.73rem;font-weight:600;letter-spacing:.18em;text-transform:uppercase;color:rgba(246,239,224,.68)}
+
+/* section heads */
+.sec-head{text-align:center;max-width:720px;margin:0 auto 54px}
+.sec-head .orn{color:var(--terra);margin-bottom:20px}
+.sec-head .eyebrow{color:var(--terra);margin-bottom:14px}
+.sec-head h2{font-size:clamp(1.85rem,3.6vw,2.75rem);line-height:1.2;color:var(--green)}
+.sec-head .am-h2{display:block;font-family:var(--serif);font-size:.5em;margin-top:12px;color:var(--muted);font-weight:400}
+.sec-head p{color:var(--muted);margin:18px 0 0;font-family:var(--serif)}
+
+/* specials */
+.specials{background:var(--ivory-2);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.sp-grid{display:grid;grid-template-columns:1fr 1fr;gap:26px}
+.sp-grid>*{min-width:0}
+.sp{position:relative;background:var(--green);color:var(--ivory);border-radius:6px;overflow:hidden;padding:44px 40px 40px;display:flex;flex-direction:column}
+.sp .pattern{position:absolute;inset:0;opacity:.05}
+.sp>*{position:relative}
+.sp .emb{width:48px;opacity:.9;margin-bottom:22px}
+.sp h3{font-size:1.55rem;color:var(--ivory)}
+.sp .am{display:block;font-family:var(--serif);font-size:.62em;color:var(--gold-soft);margin-top:7px;font-weight:400}
+.sp .tagline{font-family:var(--serif);font-style:italic;color:rgba(246,239,224,.7);font-size:.97rem;margin:16px 0 0;flex:1}
+.sp-foot{display:flex;align-items:center;justify-content:space-between;gap:14px;flex-wrap:wrap;margin-top:28px;padding-top:22px;border-top:1px solid rgba(246,239,224,.16)}
+.price-xl{font-family:var(--serif);font-size:1.9rem;font-weight:500;color:var(--gold)}
+.price-xl span{font-size:.44em;font-weight:600;letter-spacing:.14em;margin-left:7px;color:var(--gold-soft);font-family:var(--sans)}
+
+/* menu rows */
+.cols{display:grid;grid-template-columns:1fr 1fr;gap:0 56px}
+.cols>*{min-width:0}
+.row{display:flex;align-items:flex-end;gap:12px;padding:15px 0;border-bottom:1px solid var(--line)}
+.row:last-child{border-bottom:0}
+.row .nm{flex:0 1 auto}
+.row .nm h4{font-family:var(--sans);font-size:.99rem;font-weight:600;color:var(--green);line-height:1.3}
+.row .nm .note{font-family:var(--serif);font-style:italic;font-size:.78rem;color:var(--terra);margin-left:7px;font-weight:400}
+.row .nm .am{display:block;font-size:.83rem;color:var(--muted);margin-top:2px}
+.row .lead-dots{flex:1 1 auto;border-bottom:1px dotted rgba(31,58,46,.3);margin-bottom:7px;min-width:14px}
+.row .pr{font-size:1.02rem;font-weight:600;color:var(--green);white-space:nowrap}
+.row .pr small{font-size:.6em;font-weight:500;color:var(--muted);margin-left:4px;letter-spacing:.07em}
+.row .add{flex:0 0 auto;width:32px;height:32px;border-radius:50%;border:1.5px solid var(--line);background:transparent;color:var(--green);font-size:1.05rem;line-height:1;cursor:pointer;transition:all .18s;margin-bottom:2px}
+.row .add:hover{background:var(--green);color:var(--ivory);border-color:var(--green)}
+.row .add.in{background:var(--terra);border-color:var(--terra);color:#fff}
+
+/* menu view */
+.menu-hero{background:var(--green);color:var(--ivory);position:relative;overflow:hidden;text-align:center}
+.menu-hero .pattern{position:absolute;inset:0;opacity:.06}
+.menu-hero .wrap{position:relative;padding-top:66px;padding-bottom:66px}
+.menu-hero h1{font-size:clamp(2rem,4.4vw,3.1rem);color:var(--ivory)}
+.menu-hero .am{display:block;font-family:var(--serif);font-size:.46em;color:var(--gold-soft);margin-top:10px;font-weight:400}
+.menu-hero .orn{color:var(--gold);margin-bottom:22px}
+.catbar{position:sticky;top:82px;z-index:50;background:rgba(251,247,238,.96);backdrop-filter:blur(10px);border-bottom:1px solid var(--line);padding:14px 0}
+.catbar .wrap{display:flex;align-items:center;gap:12px;flex-wrap:wrap}
+.cats{display:flex;gap:8px;flex-wrap:wrap;flex:1;padding-bottom:2px}
+.cat{padding:9px 17px;border:1px solid var(--line);border-radius:999px;font-size:.76rem;font-weight:600;letter-spacing:.04em;color:var(--muted);background:transparent;cursor:pointer;white-space:nowrap;transition:all .18s}
+.cat.on{background:var(--green);color:var(--ivory);border-color:var(--green)}
+.search{display:flex;align-items:center;gap:8px;border:1px solid var(--line);border-radius:999px;padding:8px 16px;background:var(--paper);min-width:196px}
+.search input{border:0;outline:0;background:transparent;font-family:var(--sans);font-size:.84rem;width:100%;color:var(--char)}
+.mcat{padding:60px 0 0}
+.mcat h2{font-size:1.65rem;color:var(--green);letter-spacing:.02em}
+.mcat .am-h{display:block;font-family:var(--serif);font-size:.56em;color:var(--terra);margin-top:6px;font-weight:400}
+.mcat-head{display:flex;align-items:flex-end;justify-content:space-between;gap:18px;flex-wrap:wrap;padding-bottom:16px;border-bottom:2px solid var(--green);margin-bottom:26px}
+.mcat-head .n{font-family:var(--serif);font-style:italic;color:var(--muted);font-size:.9rem}
+.barnote{margin-top:46px;background:var(--ivory-2);border:1px solid var(--line);border-radius:6px;padding:28px 32px}
+.barnote h4{font-family:var(--sans);font-size:.8rem;font-weight:600;letter-spacing:.16em;text-transform:uppercase;color:var(--green)}
+.barnote .am-t{font-family:var(--serif);color:var(--terra);font-size:.85rem;margin-top:4px}
+.barnote p{font-family:var(--serif);color:var(--muted);margin:14px 0 0;line-height:1.8}
+.nores{text-align:center;color:var(--muted);font-family:var(--serif);font-style:italic;padding:70px 0}
+
+/* about */
+.about{background:var(--green);color:var(--ivory);position:relative;overflow:hidden}
+.about .pattern{position:absolute;inset:0;opacity:.05}
+.about .wrap{position:relative}
+.about h2{font-size:clamp(1.8rem,3.4vw,2.6rem);color:var(--ivory);line-height:1.22;max-width:18ch}
+.about .am-h2{display:block;font-family:var(--serif);font-size:.48em;color:var(--gold-soft);margin-top:12px;font-weight:400}
+.about-grid{display:grid;grid-template-columns:1fr 1.15fr;gap:60px;align-items:start}
+.about-grid>*{min-width:0}
+.about p{font-family:var(--serif);color:rgba(246,239,224,.82);line-height:1.95;margin:0 0 20px}
+.about p .sub{display:block;font-size:.88em;color:rgba(246,239,224,.56);margin-top:10px}
+.about .eyebrow{color:var(--gold);margin-bottom:14px}
+.pillars{display:grid;grid-template-columns:repeat(3,1fr);gap:20px;margin-top:40px}
+.pillar{border-top:1px solid rgba(201,160,99,.3);padding-top:15px}
+.pillar strong{display:block;font-family:var(--sans);font-size:.76rem;font-weight:600;letter-spacing:.09em;text-transform:uppercase;color:var(--gold);margin-bottom:4px}
+.pillar span{font-size:.85rem;color:rgba(246,239,224,.7);line-height:1.6}
+
+/* contact */
+.vgrid{display:grid;grid-template-columns:1fr 1fr;gap:26px}
+.vgrid>*{min-width:0}
+.vcard{border:1px solid var(--line);border-radius:6px;padding:38px;background:var(--ivory-2)}
+.vrow{display:flex;gap:16px;padding:16px 0;border-bottom:1px solid var(--line)}
+.vrow:last-of-type{border-bottom:0}
+.vrow .k{min-width:94px;font-size:.71rem;font-weight:600;letter-spacing:.14em;text-transform:uppercase;color:var(--terra);padding-top:4px}
+.vrow .v{font-family:var(--serif)}
+.vrow .v .sub{display:block;font-size:.88em;color:var(--muted);margin-top:3px}
+.phone-big{font-size:2.1rem;font-weight:600;color:var(--green);letter-spacing:.02em;font-family:var(--sans);display:block}
+
+/* cart */
+.cartbtn{position:fixed;right:22px;bottom:22px;z-index:80;background:var(--terra);color:#fff;border:0;border-radius:999px;padding:15px 24px;font-size:.84rem;font-weight:600;letter-spacing:.04em;cursor:pointer;box-shadow:0 10px 30px rgba(31,58,46,.26);display:none;align-items:center;gap:10px}
+.cartbtn.show{display:inline-flex}
+.cartbtn .cnt{background:#fff;color:var(--terra);border-radius:999px;min-width:22px;height:22px;display:inline-flex;align-items:center;justify-content:center;font-size:.74rem;font-weight:700}
+.scrim{position:fixed;inset:0;background:rgba(21,42,32,.5);z-index:90;opacity:0;pointer-events:none;transition:opacity .25s}
+.scrim.show{opacity:1;pointer-events:auto}
+.drawer{position:fixed;top:0;right:0;bottom:0;width:min(430px,100%);background:var(--paper);z-index:100;transform:translateX(102%);transition:transform .3s cubic-bezier(.4,0,.2,1);display:flex;flex-direction:column;box-shadow:-10px 0 40px rgba(31,58,46,.18)}
+.drawer.show{transform:none}
+.dhead{display:flex;align-items:center;justify-content:space-between;padding:24px 26px;border-bottom:1px solid var(--line);background:var(--green);color:var(--ivory)}
+.dhead h3{font-size:1.2rem;color:var(--ivory)}
+.dhead .am{display:block;font-family:var(--serif);font-size:.62em;color:var(--gold-soft);margin-top:2px;font-weight:400}
+.dclose{background:none;border:0;color:var(--ivory);font-size:1.5rem;cursor:pointer;line-height:1;padding:4px 6px}
+.dbody{flex:1;overflow-y:auto;padding:10px 26px}
+.citem{display:flex;align-items:center;gap:13px;padding:16px 0;border-bottom:1px solid var(--line)}
+.citem .ci-n{flex:1;min-width:0}
+.citem h5{margin:0;font-family:var(--sans);font-size:.9rem;font-weight:600;color:var(--green)}
+.citem .am{display:block;font-size:.78rem;color:var(--muted);margin-top:2px}
+.qty{display:flex;align-items:center;gap:4px;border:1px solid var(--line);border-radius:999px;padding:3px}
+.qty button{width:26px;height:26px;border-radius:50%;border:0;background:transparent;color:var(--green);font-size:1rem;cursor:pointer;line-height:1}
+.qty button:hover{background:var(--ivory)}
+.qty span{min-width:20px;text-align:center;font-size:.85rem;font-weight:600}
+.citem .ci-p{font-size:.92rem;font-weight:600;color:var(--green);white-space:nowrap;min-width:62px;text-align:right}
+.dfoot{border-top:1px solid var(--line);padding:22px 26px 26px;background:var(--ivory-2)}
+.total{display:flex;justify-content:space-between;align-items:baseline;margin-bottom:8px}
+.total b{font-family:var(--serif);font-size:1.5rem;color:var(--green);font-weight:500}
+.dnote{font-family:var(--serif);font-size:.8rem;color:var(--muted);line-height:1.6;margin:10px 0 18px}
+.dact{display:grid;gap:9px}
+.empty{text-align:center;padding:70px 20px;color:var(--muted);font-family:var(--serif);font-style:italic}
+
+/* footer */
+footer{background:var(--green-deep);color:rgba(246,239,224,.68);padding:64px 0 30px;font-size:.86rem}
+footer img{height:54px;margin-bottom:20px}
+.f-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:42px;padding-bottom:38px;border-bottom:1px solid rgba(246,239,224,.14)}
+.f-grid>*{min-width:0}
+footer h5{margin:0 0 15px;font-family:var(--sans);font-size:.73rem;font-weight:600;letter-spacing:.16em;text-transform:uppercase;color:var(--gold)}
+footer ul{list-style:none;margin:0;padding:0;display:grid;gap:9px}
+footer a:hover{color:var(--ivory)}
+footer li[role=link]{cursor:pointer}
+.f-bottom{display:flex;justify-content:space-between;gap:14px;padding-top:24px;font-size:.78rem;color:rgba(246,239,224,.45);flex-wrap:wrap}
+
+@media(max-width:980px){
+  .about-grid{grid-template-columns:1fr;gap:40px}
+  .about h2{max-width:none}
+  .sp-grid,.vgrid{grid-template-columns:1fr}
+  .cols{grid-template-columns:1fr;gap:0}
+  .menu{display:none}
+  .menu.open{display:flex;position:absolute;top:82px;left:0;right:0;flex-direction:column;align-items:flex-start;gap:0;background:var(--paper);border-bottom:1px solid var(--line);padding:8px 28px 18px;z-index:70}
+  .menu.open a{width:100%;padding:13px 0;border-bottom:1px solid var(--line)}
+  .nav-toggle{display:block}
+  .catbar{top:82px}
+}
+@media(max-width:620px){
+  .wrap{padding:0 20px}
+  section{padding:64px 0}
+  .hero .wrap{padding-top:66px;padding-bottom:74px}
+  .sp{padding:34px 26px 30px}
+  .vcard{padding:28px 24px}
+  .band .wrap{grid-template-columns:1fr}
+  .stat{border-right:0;border-bottom:1px solid rgba(246,239,224,.12);padding:26px 18px}
+  .stat:last-child{border-bottom:0}
+  .f-grid{grid-template-columns:1fr;gap:32px}
+  .cartbtn{right:14px;bottom:14px}
+  .search{min-width:0;flex:1}
+  .cats{flex-wrap:nowrap;overflow-x:auto;scrollbar-width:thin}
+}
+</style>
+</head>
+<body>
+
+<div class="topbar">
+  <div class="wrap">
+    <div><span class="dot"></span><span data-t="bar1">Open 24 hours · Bole Bulbula, Addis Ababa</span></div>
+    <div class="topbar-r">
+      <a href="tel:+251911338928">0911 338 928</a>
+      <div class="langs">
+        <button id="b-en" class="on" onclick="setLang('en')">EN</button>
+        <button id="b-am" onclick="setLang('am')">አማ</button>
+      </div>
+    </div>
+  </div>
+</div>
+
+<nav class="nav">
+  <div class="wrap">
+    <a href="#home"><img src="logo-nav.png" alt="Edom Kitchen · ኤዶም ማዕድ"></a>
+    <div class="menu" id="navmenu">
+      <a href="#home" data-nav="home" data-t="nHome">Home</a>
+      <a href="#menu" data-nav="menu" data-t="nMenu">Menu</a>
+      <a href="#about" data-nav="about" data-t="nAbout">About</a>
+      <a href="#contact" data-nav="contact" data-t="nContact">Contact</a>
+    </div>
+    <div class="nav-r">
+      <a class="btn btn-terra" href="tel:+251911338928" data-t="callOrder">Call to Order</a>
+      <button class="nav-toggle" onclick="document.getElementById('navmenu').classList.toggle('open')" aria-label="Menu">☰</button>
+    </div>
+  </div>
+</nav>
+
+<!-- ============ HOME ============ -->
+<div class="view" id="view-home">
+  <header class="hero">
+    <div class="pattern"></div>
+    <img class="hero-emblem" src="emblem-ivory.png" alt="">
+    <div class="wrap">
+      <div class="orn"><b></b><i></i><i></i><i></i><b></b></div>
+      <div class="eyebrow" data-t="heroEyebrow">Ethiopian Kitchen · Bole Bulbula</div>
+      <h1><span data-t="heroH1">Experience the Taste of Ethiopia.</span><span class="am-h1" data-t="heroH1Am">የኢትዮጵያን ጣዕም ይለማመዱ።</span></h1>
+      <p class="lead"><span data-t="heroLead">Fasting and non-fasting dishes prepared the traditional way and served around the clock — from morning firfir and chechebsa to kitfo, doro wot and the platters a full table shares.</span><span class="sub" data-t="heroLeadAm">የጾምና የፍስክ ምግቦች በባህላዊ አዘገጃጀት፣ ቀኑን ሙሉ።</span></p>
+      <div class="cta">
+        <a class="btn btn-gold" href="#menu" data-t="exploreMenu">Explore Our Menu</a>
+        <a class="btn btn-ghost" href="tel:+251911338928" data-t="callOrder">Call to Order</a>
+        <a class="btn btn-ghost" href="#contact" data-t="findUs">Find Our Location</a>
+      </div>
+      <div class="badge24"><span class="pulse"></span><span data-t="open24">Open 24 Hours</span></div>
+    </div>
+  </header>
+
+  <div class="band">
+    <div class="wrap">
+      <div class="stat"><b>62</b><span data-t="statDishes">Dishes on the menu</span></div>
+      <div class="stat"><b>2</b><span data-t="statKitchens">Kitchens, fasting &amp; non-fasting</span></div>
+      <div class="stat"><b>24</b><span data-t="statHours">Hours a day, every day</span></div>
+    </div>
+  </div>
+
+  <section class="specials">
+    <div class="wrap">
+      <div class="sec-head">
+        <div class="orn sm"><b></b><i></i><i></i><i></i><b></b></div>
+        <div class="eyebrow" data-t="housePlatters">The House Platters</div>
+        <h2><span data-t="twoPlates">Two plates that say everything</span><span class="am-h2" data-t="twoPlatesAm">ሁሉንም የሚናገሩ ሁለት ምግቦች</span></h2>
+      </div>
+      <div class="sp-grid" id="home-specials"></div>
+    </div>
+  </section>
+
+  <section>
+    <div class="wrap">
+      <div class="sec-head">
+        <div class="orn sm"><b></b><i></i><i></i><i></i><b></b></div>
+        <div class="eyebrow" data-t="fromMenu">From the Menu</div>
+        <h2><span data-t="allDay">Fasting and non-fasting, all day</span><span class="am-h2" data-t="allDayAm">የጾምና የፍስክ፣ ቀኑን ሙሉ</span></h2>
+        <p data-t="allDayP">A few of the dishes people come back for. The full menu runs to sixty-two.</p>
+      </div>
+      <div class="cols" id="home-taste"></div>
+      <div style="text-align:center;margin-top:48px"><a class="btn btn-dark" href="#menu" data-t="viewFull">View the full menu</a></div>
+    </div>
+  </section>
+
+  <section class="about">
+    <div class="pattern"></div>
+    <div class="wrap about-grid">
+      <div>
+        <div class="eyebrow" data-t="aboutEyebrow">About Edom Kitchen</div>
+        <h2><span data-t="aboutH">Ethiopian cooking, kept whole</span><span class="am-h2" data-t="aboutHAm">ኢትዮጵያዊ አሰራር፣ እንደነበረ</span></h2>
+      </div>
+      <div>
+        <p><span data-t="aboutP1">Edom Kitchen cooks the Ethiopian table as it is meant to be cooked — shiro and misir simmered slowly, firfir turned by hand, kitfo and tibs cut to order. Both kitchens run side by side, so a fasting guest and a non-fasting guest sit at the same table and both eat well.</span><span class="sub" data-t="aboutP1Am">የጾምና የፍስክ ማዕድ ቤቶች ጎን ለጎን ስለሚሰሩ ሁሉም በአንድ ማዕድ ይመገባል።</span></p>
+        <p><span data-t="aboutP2">The doors do not close. Whatever hour brings you to Bole Bulbula, there is a kitchen awake and a table set.</span></p>
+        <div class="pillars">
+          <div class="pillar"><strong data-t="pil1">Two kitchens</strong><span data-t="pil1s">Fasting and non-fasting, always both</span></div>
+          <div class="pillar"><strong data-t="pil2">24 hours</strong><span data-t="pil2s">Breakfast, lunch, dinner, any hour</span></div>
+          <div class="pillar"><strong data-t="pil3">Dine in · Takeaway</strong><span data-t="pil3s">Eat with us or carry it home</span></div>
+        </div>
+      </div>
+    </div>
+  </section>
+</div>
+
+<!-- ============ MENU ============ -->
+<div class="view" id="view-menu">
+  <header class="menu-hero">
+    <div class="pattern"></div>
+    <div class="wrap">
+      <div class="orn"><b></b><i></i><i></i><i></i><b></b></div>
+      <h1><span data-t="menuH1">Food Menu</span><span class="am" data-t="menuH1Am">የምግብ ዝርዝር</span></h1>
+      <p style="font-family:var(--serif);color:rgba(246,239,224,.72);margin:16px 0 0" data-t="menuSub">All prices in Ethiopian Birr · Dine in · Takeaway</p>
+    </div>
+  </header>
+  <div class="catbar">
+    <div class="wrap">
+      <div class="cats" id="cats"></div>
+      <label class="search">
+        <span style="color:var(--muted);font-size:.9rem">⌕</span>
+        <input id="q" type="search" autocomplete="off" placeholder="Search dishes" data-ph="searchPh">
+      </label>
+    </div>
+  </div>
+  <div class="wrap" id="menu-body" style="padding-bottom:90px"></div>
+</div>
+
+<!-- ============ ABOUT ============ -->
+<div class="view" id="view-about">
+  <header class="menu-hero">
+    <div class="pattern"></div>
+    <div class="wrap">
+      <div class="orn"><b></b><i></i><i></i><i></i><b></b></div>
+      <h1><span data-t="aboutH1">About Us</span><span class="am" data-t="aboutH1Am">ስለ እኛ</span></h1>
+    </div>
+  </header>
+  <section>
+    <div class="wrap" style="max-width:820px">
+      <p style="font-family:var(--serif);font-size:1.18rem;line-height:1.95;color:var(--green)" data-t="abL1">Edom Kitchen is an Ethiopian kitchen in Bole Bulbula, open every hour of every day.</p>
+      <p style="font-family:var(--serif);line-height:1.95;color:var(--char)" data-t="abL2">The cooking is traditional and unhurried. Shiro and misir are simmered down rather than rushed; firfir is turned by hand; kitfo and tibs are cut and cooked to order. Nothing is held under a lamp waiting for a customer who has not arrived yet.</p>
+      <p style="font-family:var(--serif);line-height:1.95;color:var(--char)" data-t="abL3">Two kitchens run side by side here — one fasting, one not — so that a table never has to split up over what day of the week it is. A guest keeping the fast and a guest who is not can order from the same menu, at the same table, at the same hour.</p>
+      <p style="font-family:var(--serif);line-height:1.95;color:var(--char)" data-t="abL4">That hour can be any hour. Edom Kitchen does not close. Breakfast at two in the morning is served the same way it is served at eight, and the room is open to whoever walks in.</p>
+      <p style="font-family:var(--serif);line-height:1.95;color:var(--char)" data-t="abL5">Eat with us, or carry it home — everything on the menu can be packed for takeaway.</p>
+      <div class="orn sm" style="color:var(--terra);margin:46px auto"><b></b><i></i><i></i><i></i><b></b></div>
+      <div class="pillars" style="margin-top:0">
+        <div class="pillar" style="border-color:var(--line)"><strong style="color:var(--terra)" data-t="pil1">Two kitchens</strong><span style="color:var(--muted)" data-t="pil1s">Fasting and non-fasting, always both</span></div>
+        <div class="pillar" style="border-color:var(--line)"><strong style="color:var(--terra)" data-t="pil2">24 hours</strong><span style="color:var(--muted)" data-t="pil2s">Breakfast, lunch, dinner, any hour</span></div>
+        <div class="pillar" style="border-color:var(--line)"><strong style="color:var(--terra)" data-t="pil3">Dine in · Takeaway</strong><span style="color:var(--muted)" data-t="pil3s">Eat with us or carry it home</span></div>
+      </div>
+    </div>
+  </section>
+</div>
+
+<!-- ============ CONTACT ============ -->
+<div class="view" id="view-contact">
+  <header class="menu-hero">
+    <div class="pattern"></div>
+    <div class="wrap">
+      <div class="orn"><b></b><i></i><i></i><i></i><b></b></div>
+      <h1><span data-t="contactH1">Contact &amp; Location</span><span class="am" data-t="contactH1Am">አግኙን</span></h1>
+    </div>
+  </header>
+  <section>
+    <div class="wrap">
+      <div class="vgrid">
+        <div class="vcard">
+          <div class="vrow"><div class="k" data-t="kAddress">Address</div><div class="v"><span data-t="addr">Bole Bulbula, 40/60 Condominium, Block 10, Addis Ababa</span><span class="sub" data-t="addrAm">ቦሌ ቡልቡላ፣ 40/60 ኮንዶሚኒየም፣ ብሎክ 10፣ አዲስ አበባ</span></div></div>
+          <div class="vrow"><div class="k" data-t="kHours">Hours</div><div class="v"><span data-t="hours">Open 24 hours, every day</span><span class="sub" data-t="hoursAm">በየቀኑ 24 ሰዓት ክፍት</span></div></div>
+          <div class="vrow"><div class="k" data-t="kService">Service</div><div class="v"><span data-t="service">Dine in · Takeaway</span><span class="sub" data-t="serviceAm">በቦታው ይመገቡ · ይዘው ይሂዱ</span></div></div>
+          <div style="margin-top:24px"><a class="btn btn-dark" href="https://www.google.com/maps/search/?api=1&query=Bole+Bulbula+40%2F60+Condominium+Block+10+Addis+Ababa" data-t="openMaps">Open in Google Maps</a></div>
+        </div>
+        <div class="vcard" style="text-align:center;display:flex;flex-direction:column;justify-content:center">
+          <div class="eyebrow" style="color:var(--terra);margin-bottom:12px" data-t="callOrderTitle">Call to order</div>
+          <a class="phone-big" href="tel:+251911338928">0911 338 928</a>
+          <p style="color:var(--muted);font-family:var(--serif);margin:14px 0 22px" data-t="deliveryNote">Delivery availability must be confirmed with the restaurant.</p>
+          <div style="display:grid;gap:10px;max-width:280px;margin:0 auto;width:100%">
+            <a class="btn btn-terra" href="tel:+251911338928" data-t="callNow">Call now</a>
+            <a class="btn btn-dark" href="https://wa.me/251911338928" data-t="waMsg">Message on WhatsApp</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+</div>
+
+<!-- cart -->
+<button class="cartbtn" id="cartbtn" onclick="openCart()"><span data-t="yourOrder">Your Order</span><span class="cnt" id="cartcnt">0</span></button>
+<div class="scrim" id="scrim" onclick="closeCart()"></div>
+<aside class="drawer" id="drawer" aria-label="Your order">
+  <div class="dhead">
+    <h3><span data-t="yourOrder">Your Order</span><span class="am" data-t="yourOrderAm">ትዕዛዝዎ</span></h3>
+    <button class="dclose" onclick="closeCart()" aria-label="Close">×</button>
+  </div>
+  <div class="dbody" id="dbody"></div>
+  <div class="dfoot" id="dfoot" style="display:none">
+    <div class="total"><span data-t="total">Total</span><b id="total">0 ETB</b></div>
+    <p class="dnote" data-t="orderNote">Orders are sent as a message — the restaurant confirms the order, the price and whether delivery is available. No payment is taken on this page.</p>
+    <div class="dact">
+      <a class="btn btn-terra" id="wa-link" href="#" data-t="sendWa">Send order on WhatsApp</a>
+      <a class="btn btn-dark" href="tel:+251911338928" data-t="callInstead">Call the restaurant instead</a>
+      <button class="btn btn-dark" onclick="copyOrder()" id="copybtn" data-t="copyOrder">Copy the order</button>
+    </div>
+  </div>
+</aside>
+
+<footer>
+  <div class="wrap">
+    <div class="f-grid">
+      <div>
+        <img src="logo-ivory.png" alt="Edom Kitchen">
+        <p style="margin:0;max-width:36ch" data-t="footBlurb">A 24-hour Ethiopian kitchen in Bole Bulbula, Addis Ababa. Fasting and non-fasting, dine in or takeaway.</p>
+      </div>
+      <div>
+        <h5 data-t="fExplore">Explore</h5>
+        <ul>
+          <li><a href="#home" data-t="nHome">Home</a></li>
+          <li><a href="#menu" data-t="nMenu">Menu</a></li>
+          <li><a href="#about" data-t="nAbout">About</a></li>
+          <li><a href="#contact" data-t="nContact">Contact</a></li>
+        </ul>
+      </div>
+      <div>
+        <h5 data-t="fVisit">Visit</h5>
+        <ul>
+          <li data-t="addr">Bole Bulbula, 40/60 Condominium, Block 10</li>
+          <li><a href="tel:+251911338928">0911 338 928</a></li>
+          <li><a href="https://wa.me/251911338928" data-t="waMsg">Message on WhatsApp</a></li>
+          <li data-t="open24">Open 24 Hours</li>
+        </ul>
+      </div>
+    </div>
+    <div class="f-bottom">
+      <div>© <span id="yr"></span> Edom Kitchen · ኤዶም ማዕድ</div>
+      <div data-t="pricesEtb">All prices in Ethiopian Birr (ETB)</div>
+    </div>
+  </div>
+</footer>
+
+<script src="menu-data.js"></script>
+<script>
+/* ---------------- i18n ---------------- */
+const T = {
+ bar1:{en:'Open 24 hours · Bole Bulbula, Addis Ababa', am:'ክፍት 24 ሰዓት · ቦሌ ቡልቡላ፣ አዲስ አበባ'},
+ nHome:{en:'Home',am:'መነሻ'}, nMenu:{en:'Menu',am:'ምናሌ'}, nAbout:{en:'About',am:'ስለ እኛ'}, nContact:{en:'Contact',am:'አግኙን'},
+ callOrder:{en:'Call to Order',am:'ለማዘዝ ይደውሉ'},
+ heroEyebrow:{en:'Ethiopian Kitchen · Bole Bulbula',am:'የኢትዮጵያ ማዕድ ቤት · ቦሌ ቡልቡላ'},
+ heroH1:{en:'Experience the Taste of Ethiopia.',am:'የኢትዮጵያን ጣዕም ይለማመዱ።'},
+ heroH1Am:{en:'የኢትዮጵያን ጣዕም ይለማመዱ።',am:'Experience the Taste of Ethiopia.'},
+ heroLead:{en:'Fasting and non-fasting dishes prepared the traditional way and served around the clock — from morning firfir and chechebsa to kitfo, doro wot and the platters a full table shares.',am:'የጾምና የፍስክ ምግቦች በባህላዊ አዘገጃጀት ተዘጋጅተው ቀኑን ሙሉ ይቀርባሉ — ከጠዋቱ ፍርፍርና ጨጨብሳ እስከ ክትፎ፣ ዶሮ ወጥና ሙሉ ማዕድ ትሪዎች።'},
+ heroLeadAm:{en:'የጾምና የፍስክ ምግቦች በባህላዊ አዘገጃጀት፣ ቀኑን ሙሉ።',am:'Fasting and non-fasting, prepared traditionally, around the clock.'},
+ exploreMenu:{en:'Explore Our Menu',am:'ምናሌያችንን ይመልከቱ'}, findUs:{en:'Find Our Location',am:'አድራሻችንን ያግኙ'},
+ open24:{en:'Open 24 Hours',am:'ክፍት 24 ሰዓት'},
+ statDishes:{en:'Dishes on the menu',am:'በምናሌው ያሉ ምግቦች'}, statKitchens:{en:'Kitchens, fasting & non-fasting',am:'ማዕድ ቤቶች፣ የጾምና የፍስክ'}, statHours:{en:'Hours a day, every day',am:'ሰዓት በቀን፣ በየቀኑ'},
+ housePlatters:{en:'The House Platters',am:'የቤቱ ስፔሻል'},
+ twoPlates:{en:'Two plates that say everything',am:'ሁሉንም የሚናገሩ ሁለት ምግቦች'}, twoPlatesAm:{en:'ሁሉንም የሚናገሩ ሁለት ምግቦች',am:'Two plates that say everything'},
+ fromMenu:{en:'From the Menu',am:'ከምናሌው'},
+ allDay:{en:'Fasting and non-fasting, all day',am:'የጾምና የፍስክ፣ ቀኑን ሙሉ'}, allDayAm:{en:'የጾምና የፍስክ፣ ቀኑን ሙሉ',am:'Fasting and non-fasting, all day'},
+ allDayP:{en:'A few of the dishes people come back for. The full menu runs to sixty-two.',am:'ሰዎች ተመልሰው ከሚፈልጓቸው ጥቂቶቹ። ሙሉ ምናሌው 62 ዓይነት ነው።'},
+ viewFull:{en:'View the full menu',am:'ሙሉ ምናሌውን ይዩ'},
+ aboutEyebrow:{en:'About Edom Kitchen',am:'ስለ ኤዶም ማዕድ'},
+ aboutH:{en:'Ethiopian cooking, kept whole',am:'ኢትዮጵያዊ አሰራር፣ እንደነበረ'}, aboutHAm:{en:'ኢትዮጵያዊ አሰራር፣ እንደነበረ',am:'Ethiopian cooking, kept whole'},
+ aboutP1:{en:'Edom Kitchen cooks the Ethiopian table as it is meant to be cooked — shiro and misir simmered slowly, firfir turned by hand, kitfo and tibs cut to order. Both kitchens run side by side, so a fasting guest and a non-fasting guest sit at the same table and both eat well.',am:'ኤዶም ማዕድ ኢትዮጵያዊውን ማዕድ እንደሚገባው ያዘጋጃል — ሽሮና ምስር በእርጋታ፣ ፍርፍር በእጅ፣ ክትፎና ጥብስ በትዕዛዝ።'},
+ aboutP1Am:{en:'የጾምና የፍስክ ማዕድ ቤቶች ጎን ለጎን ስለሚሰሩ ሁሉም በአንድ ማዕድ ይመገባል።',am:'The fasting and non-fasting kitchens run side by side, so everyone eats at one table.'},
+ aboutP2:{en:'The doors do not close. Whatever hour brings you to Bole Bulbula, there is a kitchen awake and a table set.',am:'በሮቻችን አይዘጉም። በማንኛውም ሰዓት ቢመጡ፣ ነቅቶ የሚጠብቅዎት ማዕድ ቤት አለ።'},
+ pil1:{en:'Two kitchens',am:'ሁለት ማዕድ ቤት'}, pil1s:{en:'Fasting and non-fasting, always both',am:'የጾምና የፍስክ፣ ሁሌም ሁለቱም'},
+ pil2:{en:'24 hours',am:'24 ሰዓት'}, pil2s:{en:'Breakfast, lunch, dinner, any hour',am:'ቁርስ፣ ምሳ፣ እራት፣ በማንኛውም ሰዓት'},
+ pil3:{en:'Dine in · Takeaway',am:'በቦታው · ይዘው'}, pil3s:{en:'Eat with us or carry it home',am:'ከእኛ ጋር ይመገቡ ወይም ይዘው ይሂዱ'},
+ menuH1:{en:'Food Menu',am:'የምግብ ዝርዝር'}, menuH1Am:{en:'የምግብ ዝርዝር',am:'Food Menu'},
+ menuSub:{en:'All prices in Ethiopian Birr · Dine in · Takeaway',am:'ሁሉም ዋጋዎች በኢትዮጵያ ብር · በቦታው · ይዘው'},
+ searchPh:{en:'Search dishes',am:'ምግብ ይፈልጉ'},
+ aboutH1:{en:'About Us',am:'ስለ እኛ'}, aboutH1Am:{en:'ስለ እኛ',am:'About Us'},
+ abL1:{en:'Edom Kitchen is an Ethiopian kitchen in Bole Bulbula, open every hour of every day.',am:'ኤዶም ማዕድ በቦሌ ቡልቡላ የሚገኝ፣ በየቀኑ ሰዓቱን ሙሉ ክፍት የሆነ ኢትዮጵያዊ ማዕድ ቤት ነው።'},
+ abL2:{en:'The cooking is traditional and unhurried. Shiro and misir are simmered down rather than rushed; firfir is turned by hand; kitfo and tibs are cut and cooked to order. Nothing is held under a lamp waiting for a customer who has not arrived yet.',am:'አሰራራችን ባህላዊና የተረጋጋ ነው። ሽሮና ምስር በእርጋታ ይበስላሉ፤ ፍርፍር በእጅ ይገለበጣል፤ ክትፎና ጥብስ በትዕዛዝ ይዘጋጃሉ።'},
+ abL3:{en:'Two kitchens run side by side here — one fasting, one not — so that a table never has to split up over what day of the week it is. A guest keeping the fast and a guest who is not can order from the same menu, at the same table, at the same hour.',am:'ሁለት ማዕድ ቤቶች ጎን ለጎን ይሰራሉ — አንዱ የጾም፣ አንዱ የፍስክ — ስለዚህ ማዕዱ በቀኑ ምክንያት አይከፋፈልም።'},
+ abL4:{en:'That hour can be any hour. Edom Kitchen does not close. Breakfast at two in the morning is served the same way it is served at eight, and the room is open to whoever walks in.',am:'በማንኛውም ሰዓት። ኤዶም ማዕድ አይዘጋም። በሌሊቱ ስምንት ሰዓት የሚቀርበው ቁርስ እንደ ጠዋቱ ነው።'},
+ abL5:{en:'Eat with us, or carry it home — everything on the menu can be packed for takeaway.',am:'ከእኛ ጋር ይመገቡ ወይም ይዘው ይሂዱ — በምናሌው ያለው ሁሉ ተጠቅልሎ ሊሰጥ ይችላል።'},
+ contactH1:{en:'Contact & Location',am:'አግኙን'}, contactH1Am:{en:'አግኙን',am:'Contact & Location'},
+ kAddress:{en:'Address',am:'አድራሻ'}, kHours:{en:'Hours',am:'የስራ ሰዓት'}, kService:{en:'Service',am:'አገልግሎት'},
+ addr:{en:'Bole Bulbula, 40/60 Condominium, Block 10, Addis Ababa',am:'ቦሌ ቡልቡላ፣ 40/60 ኮንዶሚኒየም፣ ብሎክ 10፣ አዲስ አበባ'},
+ addrAm:{en:'ቦሌ ቡልቡላ፣ 40/60 ኮንዶሚኒየም፣ ብሎክ 10፣ አዲስ አበባ',am:'Bole Bulbula, 40/60 Condominium, Block 10, Addis Ababa'},
+ hours:{en:'Open 24 hours, every day',am:'በየቀኑ 24 ሰዓት ክፍት'}, hoursAm:{en:'በየቀኑ 24 ሰዓት ክፍት',am:'Open 24 hours, every day'},
+ service:{en:'Dine in · Takeaway',am:'በቦታው ይመገቡ · ይዘው ይሂዱ'}, serviceAm:{en:'በቦታው ይመገቡ · ይዘው ይሂዱ',am:'Dine in · Takeaway'},
+ openMaps:{en:'Open in Google Maps',am:'በGoogle Maps ይክፈቱ'},
+ callOrderTitle:{en:'Call to order',am:'ለማዘዝ ይደውሉ'},
+ deliveryNote:{en:'Delivery availability must be confirmed with the restaurant.',am:'የዴሊቨሪ አገልግሎት መኖሩን ከምግብ ቤቱ ያረጋግጡ።'},
+ callNow:{en:'Call now',am:'አሁን ይደውሉ'}, waMsg:{en:'Message on WhatsApp',am:'በWhatsApp ይላኩ'},
+ yourOrder:{en:'Your Order',am:'ትዕዛዝዎ'}, yourOrderAm:{en:'ትዕዛዝዎ',am:'Your Order'},
+ total:{en:'Total',am:'ጠቅላላ'},
+ orderNote:{en:'Orders are sent as a message — the restaurant confirms the order, the price and whether delivery is available. No payment is taken on this page.',am:'ትዕዛዙ በመልእክት ይላካል — ምግብ ቤቱ ትዕዛዙን፣ ዋጋውንና የዴሊቨሪ አገልግሎት መኖሩን ያረጋግጣል። በዚህ ገጽ ክፍያ አይፈጸምም።'},
+ sendWa:{en:'Send order on WhatsApp',am:'ትዕዛዙን በWhatsApp ይላኩ'},
+ callInstead:{en:'Call the restaurant instead',am:'በስልክ ይደውሉ'},
+ copyOrder:{en:'Copy the order',am:'ትዕዛዙን ይቅዱ'}, copied:{en:'Copied',am:'ተቀድቷል'},
+ emptyCart:{en:'Nothing added yet. Tap + beside a dish on the menu.',am:'እስካሁን ምንም አልተጨመረም። በምናሌው ከምግቡ አጠገብ ያለውን + ይጫኑ።'},
+ browseMenu:{en:'Browse the menu',am:'ምናሌውን ይመልከቱ'},
+ fExplore:{en:'Explore',am:'ዳስሱ'}, fVisit:{en:'Visit',am:'ይጎብኙን'},
+ footBlurb:{en:'A 24-hour Ethiopian kitchen in Bole Bulbula, Addis Ababa. Fasting and non-fasting, dine in or takeaway.',am:'በቦሌ ቡልቡላ፣ አዲስ አበባ የሚገኝ የ24 ሰዓት ኢትዮጵያዊ ማዕድ ቤት።'},
+ pricesEtb:{en:'All prices in Ethiopian Birr (ETB)',am:'ሁሉም ዋጋዎች በኢትዮጵያ ብር'},
+ all:{en:'All',am:'ሁሉም'}, noRes:{en:'No dish matches that search.',am:'በዚህ ፍለጋ የተገኘ ምግብ የለም።'},
+ addedTo:{en:'Add',am:'ጨምር'}, orderFrom:{en:'Order from Edom Kitchen',am:'ከኤዶም ማዕድ ትዕዛዝ'}
+};
+let lang = 'en';
+function t(k){ const e = T[k]; return e ? (e[lang] || e.en) : ''; }
+
+function applyLang(){
+  document.querySelectorAll('[data-t]').forEach(el=>{ el.textContent = t(el.dataset.t); });
+  document.querySelectorAll('[data-ph]').forEach(el=>{ el.placeholder = t(el.dataset.ph); });
+  document.documentElement.lang = (lang === 'am' ? 'am' : 'en');
+  document.getElementById('b-en').classList.toggle('on', lang === 'en');
+  document.getElementById('b-am').classList.toggle('on', lang === 'am');
+  renderHome(); renderMenu(); renderCart();
+}
+function setLang(l){ lang = l; try{ localStorage.setItem('edom_lang', l); }catch(e){} applyLang(); }
+
+const L = (o) => lang === 'am' ? o.am : o.en;
+const S = (o) => lang === 'am' ? o.en : o.am;   /* secondary line = the other language */
+const money = (n) => n.toLocaleString('en-US');
+
+/* ---------------- cart ---------------- */
+let cart = {};
+try { cart = JSON.parse(localStorage.getItem('edom_cart') || '{}') || {}; } catch(e){ cart = {}; }
+function saveCart(){ try{ localStorage.setItem('edom_cart', JSON.stringify(cart)); }catch(e){} }
+function findItem(key){
+  for (const c of EDOM_MENU){
+    if (c.special && ('sp:' + c.id) === key) return c.special;
+    for (const i of c.items) if ((c.id + ':' + i.en) === key) return i;
+  }
+  return null;
+}
+function addItem(key){ cart[key] = (cart[key]||0) + 1; saveCart(); renderCart(); markRows(); }
+function setQty(key, n){ if(n<=0) delete cart[key]; else cart[key]=n; saveCart(); renderCart(); markRows(); }
+function cartCount(){ return Object.values(cart).reduce((a,b)=>a+b,0); }
+function cartTotal(){ return Object.entries(cart).reduce((s,[k,q])=>{ const it=findItem(k); return s + (it? it.p*q : 0); },0); }
+function markRows(){
+  document.querySelectorAll('.add').forEach(b=>{ b.classList.toggle('in', !!cart[b.dataset.key]); });
+}
+function orderText(){
+  const lines = Object.entries(cart).map(([k,q])=>{ const it=findItem(k); if(!it) return null;
+    return q + ' × ' + it.en + ' (' + it.am + ') — ' + money(it.p*q) + ' ETB'; }).filter(Boolean);
+  return t('orderFrom') + '\n\n' + lines.join('\n') + '\n\n' + t('total') + ': ' + money(cartTotal()) + ' ETB';
+}
+function renderCart(){
+  const n = cartCount();
+  document.getElementById('cartcnt').textContent = n;
+  document.getElementById('cartbtn').classList.toggle('show', n > 0);
+  const body = document.getElementById('dbody'), foot = document.getElementById('dfoot');
+  if (n === 0){
+    body.innerHTML = '<div class="empty">' + t('emptyCart') + '<div style="margin-top:22px"><a class="btn btn-dark btn-sm" href="#menu" onclick="closeCart()">' + t('browseMenu') + '</a></div></div>';
+    foot.style.display = 'none'; return;
+  }
+  body.innerHTML = Object.entries(cart).map(([k,q])=>{ const it = findItem(k); if(!it) return '';
+    return '<div class="citem"><div class="ci-n"><h5>' + L(it) + '</h5><span class="am">' + S(it) + '</span></div>' +
+      '<div class="qty"><button onclick="setQty(\'' + k.replace(/'/g,"\\'") + '\',' + (q-1) + ')" aria-label="-">−</button><span>' + q + '</span>' +
+      '<button onclick="setQty(\'' + k.replace(/'/g,"\\'") + '\',' + (q+1) + ')" aria-label="+">+</button></div>' +
+      '<div class="ci-p">' + money(it.p*q) + '</div></div>';
+  }).join('');
+  foot.style.display = '';
+  document.getElementById('total').textContent = money(cartTotal()) + ' ETB';
+  document.getElementById('wa-link').href = 'https://wa.me/251911338928?text=' + encodeURIComponent(orderText());
+}
+function openCart(){ document.getElementById('drawer').classList.add('show'); document.getElementById('scrim').classList.add('show'); }
+function closeCart(){ document.getElementById('drawer').classList.remove('show'); document.getElementById('scrim').classList.remove('show'); }
+function copyOrder(){
+  const b = document.getElementById('copybtn');
+  navigator.clipboard.writeText(orderText()).then(()=>{ b.textContent = t('copied'); setTimeout(()=>{ b.textContent = t('copyOrder'); }, 1800); })
+  .catch(()=>{ b.textContent = t('copyOrder'); });
+}
+
+/* ---------------- rendering ---------------- */
+function rowHTML(key, it){
+  const note = (lang==='am' ? it.nAm : it.nEn);
+  return '<div class="row"><div class="nm"><h4>' + L(it) + (note ? '<span class="note">' + note + '</span>' : '') +
+    '</h4><span class="am">' + S(it) + '</span></div>' +
+    '<div class="lead-dots"></div><div class="pr">' + money(it.p) + '<small>ETB</small></div>' +
+    '<button class="add' + (cart[key]?' in':'') + '" data-key="' + key + '" onclick="addItem(\'' + key.replace(/'/g,"\\'") + '\')" aria-label="Add">+</button></div>';
+}
+function specialHTML(c){
+  const s = c.special, key = 'sp:' + c.id;
+  return '<article class="sp"><div class="pattern"></div>' +
+    '<img class="emb" src="emblem-ivory.png" alt="">' +
+    '<h3>' + L(s) + '<span class="am">' + S(s) + '</span></h3>' +
+    '<p class="tagline">' + (lang==='am' ? s.tagAm : s.tagEn) + '</p>' +
+    '<div class="sp-foot"><div class="price-xl">' + money(s.p) + '<span>ETB</span></div>' +
+    '<button class="btn btn-gold" onclick="addItem(\'' + key + '\')">' + t('addedTo') + '</button></div></article>';
+}
+function renderHome(){
+  const sp = document.getElementById('home-specials');
+  if (sp) sp.innerHTML = EDOM_MENU.filter(c=>c.special).map(specialHTML).join('');
+  const picks = [
+    ['fasting-main','Beyaynetu Platter'],['fisk-main','Kitfo'],
+    ['fasting-breakfast','Enjera Firfir'],['fisk-main','Doro Wot'],
+    ['fasting-main','Shiro'],['fisk-main','Tibs'],
+    ['fisk-breakfast','Chechebsa'],['fasting-main','Misir Wot']
+  ];
+  const host = document.getElementById('home-taste');
+  if (!host) return;
+  const half = Math.ceil(picks.length/2), colA = [], colB = [];
+  picks.forEach((p,idx)=>{
+    const c = EDOM_MENU.find(x=>x.id===p[0]); const it = c.items.find(x=>x.en===p[1]);
+    if(!it) return;
+    (idx < half ? colA : colB).push(rowHTML(c.id + ':' + it.en, it));
+  });
+  host.innerHTML = '<div>' + colA.join('') + '</div><div>' + colB.join('') + '</div>';
+  markRows();
+}
+let activeCat = 'all';
+function renderCats(){
+  const host = document.getElementById('cats'); if(!host) return;
+  host.innerHTML = ['<button class="cat' + (activeCat==='all'?' on':'') + '" onclick="setCat(\'all\')">' + t('all') + '</button>']
+    .concat(EDOM_MENU.map(c=>'<button class="cat' + (activeCat===c.id?' on':'') + '" onclick="setCat(\'' + c.id + '\')">' + L(c) + '</button>')).join('');
+}
+function setCat(id){ activeCat = id; renderCats(); renderMenu(); }
+function renderMenu(){
+  renderCats();
+  const host = document.getElementById('menu-body'); if(!host) return;
+  const qEl = document.getElementById('q');
+  const q = (qEl ? qEl.value : '').trim().toLowerCase();
+  let out = '', found = 0;
+  EDOM_MENU.forEach(c=>{
+    if (activeCat !== 'all' && activeCat !== c.id) return;
+    const items = c.items.filter(i=> !q || (i.en+' '+i.am).toLowerCase().includes(q));
+    const showSpecial = c.special && (!q || (c.special.en+' '+c.special.am).toLowerCase().includes(q));
+    if (!items.length && !showSpecial) return;
+    found += items.length + (showSpecial?1:0);
+    out += '<div class="mcat"><div class="mcat-head"><h2>' + L(c) + '<span class="am-h">' + S(c) + '</span></h2>' +
+      ((c.noteEn && !q) ? '<div class="n">' + (lang==='am'?c.noteAm:c.noteEn) + '</div>' : '') + '</div>';
+    if (showSpecial) out += '<div class="sp-grid" style="grid-template-columns:1fr;margin-bottom:30px">' + specialHTML(c) + '</div>';
+    const half = Math.ceil(items.length/2);
+    const a = items.slice(0,half).map(i=>rowHTML(c.id+':'+i.en,i)).join('');
+    const b = items.slice(half).map(i=>rowHTML(c.id+':'+i.en,i)).join('');
+    out += '<div class="cols"><div>' + a + '</div><div>' + b + '</div></div></div>';
+  });
+  if (!found) out = '<div class="nores">' + t('noRes') + '</div>';
+  if ((activeCat === 'all' || activeCat === 'drinks') && !q){
+    out += '<div class="barnote"><h4>' + (lang==='am'?EDOM_BAR.titleAm:EDOM_BAR.titleEn) + '</h4>' +
+      '<div class="am-t">' + (lang==='am'?EDOM_BAR.titleEn:EDOM_BAR.titleAm) + '</div>' +
+      '<p>' + (lang==='am'?EDOM_BAR.bodyAm:EDOM_BAR.bodyEn) + '</p></div>';
+  }
+  host.innerHTML = out;
+  markRows();
+}
+
+/* ---------------- routing ---------------- */
+const VIEWS = ['home','menu','about','contact'];
+function route(){
+  let h = (location.hash || '#home').slice(1);
+  if (!VIEWS.includes(h)) h = 'home';
+  VIEWS.forEach(v=>{ document.getElementById('view-' + v).classList.toggle('on', v === h); });
+  document.querySelectorAll('[data-nav]').forEach(a=>a.classList.toggle('on', a.dataset.nav === h));
+  document.getElementById('navmenu').classList.remove('open');
+  window.scrollTo(0,0);
+}
+window.addEventListener('hashchange', route);
+
+/* ---------------- boot ---------------- */
+try { const s = localStorage.getItem('edom_lang'); if (s === 'am' || s === 'en') lang = s; } catch(e){}
+document.getElementById('yr').textContent = new Date().getFullYear();
+const qEl = document.getElementById('q');
+if (qEl) qEl.addEventListener('input', renderMenu);
+applyLang();
+route();
+</script>
+
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"Restaurant",
+  "name":"Edom Kitchen",
+  "alternateName":"ኤዶም ማዕድ",
+  "servesCuisine":["Ethiopian"],
+  "priceRange":"ETB 70–2500",
+  "telephone":"+251911338928",
+  "currenciesAccepted":"ETB",
+  "openingHoursSpecification":[{"@type":"OpeningHoursSpecification","dayOfWeek":["Monday","Tuesday","Wednesday","Thursday","Friday","Saturday","Sunday"],"opens":"00:00","closes":"23:59"}],
+  "address":{"@type":"PostalAddress","streetAddress":"Bole Bulbula, 40/60 Condominium, Block 10","addressLocality":"Addis Ababa","addressCountry":"ET"},
+  "acceptsReservations":"False",
+  "hasMenu":{"@type":"Menu","name":"Edom Kitchen Food Menu","inLanguage":["en","am"]}
+}
+</script>
+</body>
+</html>
