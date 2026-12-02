@@ -112,6 +112,17 @@ window.EDOM_MENU = [
       { en:'Ambo Mineral Water',  am:'አምቦ ውሃ',      p:70 },
       { en:'Malt Drink',          am:'ማልት',          p:120 }
     ]
+  },
+  {
+    id: 'packages',
+    en: 'Special Packages', am: 'ስፔሻል ፓኬጆች',
+    noteEn: 'Full dish list on request', noteAm: 'ሙሉ የምግብ ዝርዝር ይጠይቁን',
+    items: [
+      { en:'Fasting Package',     am:'የጾም ፓኬጅ',    p:800,  nEn:'full',  nAm:'ሙሉ' },
+      { en:'Non-Fasting Package', am:'የፍስክ ፓኬጅ',   p:1500, nEn:'full',  nAm:'ሙሉ' },
+      { en:'Fasting Package',     am:'የጾም ፓኬጅ',    p:300,  nEn:'small', nAm:'አነስተኛ' },
+      { en:'Non-Fasting Package', am:'የፍስክ ፓኬጅ',   p:600,  nEn:'small', nAm:'አነስተኛ' }
+    ]
   }
 ];
 
