@@ -136,6 +136,22 @@ section{padding:92px 0}
 .row .add{flex:0 0 auto;width:32px;height:32px;border-radius:50%;border:1.5px solid var(--line);background:transparent;color:var(--green);font-size:1.05rem;line-height:1;cursor:pointer;transition:all .18s;margin-bottom:2px}
 .row .add:hover{background:var(--green);color:var(--ivory);border-color:var(--green)}
 .row .add.in{background:var(--terra);border-color:var(--terra);color:#fff}
+.row.pic{align-items:center}
+.row .th{flex:0 0 auto;width:60px;height:60px;border-radius:10px;object-fit:cover;display:block;
+         border:0;padding:0;background:var(--line);cursor:zoom-in;box-shadow:0 1px 4px rgba(31,58,46,.14)}
+.row .th:hover{box-shadow:0 2px 10px rgba(31,58,46,.26)}
+.row.pic .lead-dots,.row.pic .add{margin-bottom:0}
+
+/* photo viewer */
+.lb{position:fixed;inset:0;z-index:120;display:none;align-items:center;justify-content:center;
+    padding:24px;background:rgba(18,32,26,.9)}
+.lb.on{display:flex}
+.lb figure{max-width:620px;width:100%;text-align:center}
+.lb img{width:100%;height:auto;border-radius:14px;display:block}
+.lb figcaption{margin-top:14px;color:var(--ivory);font-family:var(--sans);font-size:1.02rem;font-weight:600}
+.lb figcaption span{display:block;margin-top:3px;font-weight:400;font-size:.86rem;opacity:.72}
+.lb .x{position:absolute;top:18px;right:20px;width:42px;height:42px;border-radius:50%;
+       border:1px solid rgba(255,255,255,.35);background:transparent;color:#fff;font-size:1.3rem;cursor:pointer}
 
 /* menu view */
 .menu-hero{background:var(--green);color:var(--ivory);position:relative;overflow:hidden;text-align:center}
@@ -491,6 +507,11 @@ footer li[role=link]{cursor:pointer}
   </div>
 </footer>
 
+<div class="lb" id="lb" onclick="if(event.target===this)closePic()">
+  <button class="x" onclick="closePic()" aria-label="Close">&times;</button>
+  <figure><img src="" alt=""><figcaption></figcaption></figure>
+</div>
+
 <script src="menu-data.js"></script>
 <script>
 /* ---------------- i18n ---------------- */
@@ -569,6 +590,23 @@ function setLang(l){ lang = l; try{ localStorage.setItem('edom_lang', l); }catch
 const L = (o) => lang === 'am' ? o.am : o.en;
 const S = (o) => lang === 'am' ? o.en : o.am;   /* secondary line = the other language */
 const money = (n) => n.toLocaleString('en-US');
+const esc = (s) => String(s).replace(/\\/g,'\\\\').replace(/'/g,"\\'").replace(/"/g,'&quot;');
+
+/* ---------------- dish photos ---------------- */
+function openPic(slug, name, alt){
+  const lb = document.getElementById('lb'); if(!lb) return;
+  lb.querySelector('img').src = 'dish-' + slug + '.jpg';
+  lb.querySelector('img').alt = name;
+  lb.querySelector('figcaption').innerHTML = name + '<span>' + alt + '</span>';
+  lb.classList.add('on');
+  document.body.style.overflow = 'hidden';
+}
+function closePic(){
+  const lb = document.getElementById('lb'); if(!lb) return;
+  lb.classList.remove('on');
+  document.body.style.overflow = '';
+}
+document.addEventListener('keydown', (e)=>{ if(e.key === 'Escape') closePic(); });
 
 /* ---------------- cart ---------------- */
 let cart = {};
@@ -623,7 +661,10 @@ function copyOrder(){
 /* ---------------- rendering ---------------- */
 function rowHTML(key, it){
   const note = (lang==='am' ? it.nAm : it.nEn);
-  return '<div class="row"><div class="nm"><h4>' + L(it) + (note ? '<span class="note">' + note + '</span>' : '') +
+  const th = it.img ? '<img class="th" src="dish-' + it.img + '-sm.jpg" alt="' + L(it) +
+    '" loading="lazy" width="60" height="60" onclick="openPic(\'' + it.img + '\',\'' +
+    esc(L(it)) + '\',\'' + esc(S(it)) + '\')">' : '';
+  return '<div class="row' + (it.img ? ' pic' : '') + '">' + th + '<div class="nm"><h4>' + L(it) + (note ? '<span class="note">' + note + '</span>' : '') +
     '</h4><span class="am">' + S(it) + '</span></div>' +
     '<div class="lead-dots"></div><div class="pr">' + money(it.p) + '<small>ETB</small></div>' +
     '<button class="add' + (cart[key]?' in':'') + '" data-key="' + key + '" onclick="addItem(\'' + key.replace(/'/g,"\\'") + '\')" aria-label="Add">+</button></div>';
