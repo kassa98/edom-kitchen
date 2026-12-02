@@ -79,6 +79,8 @@ window.EDOM_MENU = [
     },
     items: [
       { en:'Kitfo',             am:'ክትፎ',          p:1500 },
+      { en:'Wolando',           am:'ዎላንዶ',         p:1500 },
+      { en:'Gored Gored',       am:'ጎረድ ጎረድ',      p:1500 },
       { en:'Doro Wot',          am:'ዶሮ ወጥ',        p:1000 },
       { en:'Tibs',              am:'ጥብስ',          p:800 },
       { en:'Tibs Wot',          am:'ጥብስ ወጥ',       p:800 },
@@ -92,7 +94,9 @@ window.EDOM_MENU = [
       { en:'Doro Fanta',        am:'ዶሮ ፋንታ',       p:600 },
       { en:'Bozena Shiro',      am:'ቦዘና ሽሮ',       p:600 },
       { en:'Gomen be Siga',     am:'ጎመን በስጋ',      p:600, nEn:'twice a week', nAm:'በሳምንት ሁለት ጊዜ' },
+      { en:'Dinich be Siga',    am:'ድንች በስጋ',      p:600 },
       { en:'Ayib be Qibe',      am:'አይብ በቅቤ',      p:500 },
+      { en:'Pasta be Siga',     am:'ፖስታ በስጋ',      p:500 },
       { en:'Shiro be Qibe',     am:'ሽሮ በቅቤ',       p:350 }
     ]
   },
